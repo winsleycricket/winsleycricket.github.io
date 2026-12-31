@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Winsley CC | Administration Portal</title>
+
+    <style>
+        :root {
+            --club-green: #00af50;
+            --dark-green: #006b32;
+            --background: #f4f6f4;
+            --text: #25332a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+        }
+
+        header {
+            background: var(--club-green);
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 1rem;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-top: 6px solid var(--club-green);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            transition: transform 0.2s,
+                        box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: var(--dark-green);
+            font-size: 1.35rem;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #555;
+            flex-grow: 1;
+        }
+
+        .button {
+            display: block;
+            margin-top: 20px;
+            padding: 13px 20px;
+
+            background: var(--club-green);
+            color: white;
+
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+        .button:hover,
+        .button:focus-visible {
+            background: var(--dark-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #777;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            main {
+                margin: 25px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Winsley Cricket Club</h1>
+    <p>Administration Portal</p>
+</header>
+
+<main>
+
+    <div class="dashboard">
+
+        <!-- ACTIONS TRACKER -->
+
+        <section class="card">
+
+            <h2>Executive Committee Actions</h2>
+
+            <p>
+                Manage committee actions, track progress,
+                record updates and monitor outstanding
+                deadlines.
+            </p>
+
+            <a class="button"
+               href="committee_actions/public/index.php">
+                Open Actions Tracker
+            </a>
+
+        </section>
+
+
+        <!-- BAR TRAINING -->
+
+        <section class="card">
+
+            <h2>Bar Training Register</h2>
+
+            <p>
+                Maintain records of bar training,
+                track completed training and manage
+                authorised bar volunteers.
+            </p>
+
+            <a class="button"
+               href="bartraining/public/index.php">
+                Open Bar Training
+            </a>
+
+        </section>
+
+
+        <!-- KEYHOLDER REGISTER -->
+
+        <section class="card">
+
+            <h2>Keyholder Register</h2>
+
+            <p>
+                Maintain the club's keyholder records,
+                issue and return keys, reassign keys
+                and review allocation history.
+            </p>
+
+            <a class="button"
+               href="keyregister/index.php">
+                Open Keyholder Register
+            </a>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    Winsley Cricket Club &bull; Club Administration
+</footer>
+
+</body>
+</html>
